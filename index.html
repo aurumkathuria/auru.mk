@@ -30,7 +30,7 @@
   .dim { color: var(--dim); }
 
   main { flex: 1; width: 100%; max-width: 1240px; margin: 0 auto; padding: 28px 18px 64px; display: grid; gap: 28px; }
-  @media (min-width: 860px) { main { grid-template-columns: 1fr 1.1fr; gap: 56px; align-items: center; padding-top: 48px; } }
+  @media (min-width: 860px) { main > .ph { order: 2; } main { grid-template-columns: 1.1fr 1fr; gap: 56px; align-items: center; padding-top: 48px; } }
 
   .ph { position: relative; overflow: hidden; aspect-ratio: 4 / 5; background: radial-gradient(90% 70% at 30% 20%, rgba(92, 26, 36, .7), rgba(42, 16, 19, .9) 55%, #140f0f); }
   @media (min-width: 860px) { .ph { aspect-ratio: 2 / 3; max-height: 82vh; } }
