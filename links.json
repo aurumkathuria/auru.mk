@@ -1,8 +1,7 @@
 {
-  "model":    "https://model.auru.mk",
-  "ig":       "https://www.instagram.com/whoa_aurum/",
-  "in":       "https://www.linkedin.com/in/heyaurum",
+  "model": "https://model.auru.mk",
+  "ig": "https://www.instagram.com/whoa_aurum/",
+  "in": "https://www.linkedin.com/in/heyaurum",
   "linkedin": "https://www.linkedin.com/in/heyaurum",
-  "cal":      "https://calendly.com/aurumk/lets-talk",
-  "resume":   "https://docs.google.com/document/d/11zsXtLLleD8iSIKlN-HXQZqjHaWVFPsLrbxd9r8nfh0/view"
+  "cal": "https://calendly.com/aurumk/lets-talk"
 }
